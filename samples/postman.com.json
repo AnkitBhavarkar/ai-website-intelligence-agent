@@ -1,0 +1,236 @@
+{
+  "report_id": "postman-com-2a4ffd69",
+  "domain": "postman.com",
+  "normalized_url": "https://postman.com",
+  "generated_at": "2026-12-16T17:50:45.449873Z",
+  "status": "completed",
+  "crawler_used": "apify_fallback_playwright",
+  "pages_scraped": [
+    {
+      "url": "https://www.postman.com/",
+      "page_type": "home",
+      "status_code": 200,
+      "title": "API engineering for your agents",
+      "chars_extracted": 3044,
+      "error": null,
+      "blocked": false
+    },
+    {
+      "url": "https://www.postman.com/pricing/",
+      "page_type": "pricing",
+      "status_code": 200,
+      "title": "Plans & Pricing | Postman API Platform",
+      "chars_extracted": 11795,
+      "error": null,
+      "blocked": false
+    },
+    {
+      "url": "https://www.postman.com/product/",
+      "page_type": "company",
+      "status_code": 200,
+      "title": "Postman: API engineering for your agents",
+      "chars_extracted": 11122,
+      "error": null,
+      "blocked": false
+    }
+  ],
+  "scraped_pages_content": [],
+  "warnings": [
+    "Apify fallback to Playwright: Apify run KCuaA8eCM0X9kJZZQ ended with status TIMED-OUT after 122.2s: Crawled 2/69 pages, 0 failed requests, desired concurrency 2."
+  ],
+  "intelligence": {
+    "company_name": "Postman",
+    "company_overview": "Postman is an AI-native platform for API engineering that provides developers, teams, and autonomous AI agents with tools to design, test, document, mock, monitor, and govern APIs. The platform features a Context Graph for API discovery and relationship mapping, an API client, spec hub, mock servers, automated testing, and secure credential handling.",
+    "overview_sources": [
+      "https://www.postman.com/",
+      "https://www.postman.com/product/"
+    ],
+    "products_and_services": [
+      {
+        "name": "API Client",
+        "description": "Multi-protocol API client with built-in authentication, environments, variables, and request history.",
+        "source_urls": [
+          "https://www.postman.com/product/",
+          "https://www.postman.com/pricing/"
+        ]
+      },
+      {
+        "name": "Context Graph",
+        "description": "A structured, queryable map of APIs, collections, and relationships for agents and developers.",
+        "source_urls": [
+          "https://www.postman.com/",
+          "https://www.postman.com/pricing/",
+          "https://www.postman.com/product/"
+        ]
+      },
+      {
+        "name": "Fabric",
+        "description": "The AI-native gateway for AI, MCP, and API traffic, governing policy, identity, and scope at the edge.",
+        "source_urls": [
+          "https://www.postman.com/",
+          "https://www.postman.com/pricing/"
+        ]
+      },
+      {
+        "name": "Astropods",
+        "description": "The agent operating system that runs and controls AI agents in production with runtime, observability, and guardrails.",
+        "source_urls": [
+          "https://www.postman.com/",
+          "https://www.postman.com/pricing/"
+        ]
+      },
+      {
+        "name": "Fern",
+        "description": "The docs, SDK, and CLI layer that makes every API discoverable, typed, and callable.",
+        "source_urls": [
+          "https://www.postman.com/",
+          "https://www.postman.com/pricing/"
+        ]
+      },
+      {
+        "name": "Passport",
+        "description": "The credential proxy that lets developers and agents call approved APIs without holding secrets.",
+        "source_urls": [
+          "https://www.postman.com/",
+          "https://www.postman.com/pricing/"
+        ]
+      },
+      {
+        "name": "Spec Hub",
+        "description": "Hub for designing and importing API definitions and schemas.",
+        "source_urls": [
+          "https://www.postman.com/product/",
+          "https://www.postman.com/pricing/"
+        ]
+      },
+      {
+        "name": "Mock Servers",
+        "description": "Hosted and local mock servers to spin up mocks before the API exists.",
+        "source_urls": [
+          "https://www.postman.com/",
+          "https://www.postman.com/product/",
+          "https://www.postman.com/pricing/"
+        ]
+      },
+      {
+        "name": "Postman CLI",
+        "description": "Command-line tool to run collections, tests, and automated workflows from a terminal, CI pipeline, or coding agent.",
+        "source_urls": [
+          "https://www.postman.com/pricing/",
+          "https://www.postman.com/product/"
+        ]
+      },
+      {
+        "name": "Postman MCP Server",
+        "description": "Model Context Protocol server connecting AI agents to organization APIs.",
+        "source_urls": [
+          "https://www.postman.com/product/"
+        ]
+      }
+    ],
+    "target_audience_icp": [
+      {
+        "value": "Developers",
+        "source_urls": [
+          "https://www.postman.com/product/"
+        ]
+      },
+      {
+        "value": "QA Engineers",
+        "source_urls": [
+          "https://www.postman.com/product/"
+        ]
+      },
+      {
+        "value": "API and platform teams",
+        "source_urls": [
+          "https://www.postman.com/product/"
+        ]
+      },
+      {
+        "value": "Security and governance teams",
+        "source_urls": [
+          "https://www.postman.com/product/"
+        ]
+      },
+      {
+        "value": "Coding agents and AI agents",
+        "source_urls": [
+          "https://www.postman.com/",
+          "https://www.postman.com/product/"
+        ]
+      }
+    ],
+    "business_model": {
+      "value": "SaaS per-seat and usage-based pricing with Free, Solo, Team, and Enterprise plans, supplemented by Postman Credit Units (PCU) and AI credits.",
+      "source_urls": [
+        "https://www.postman.com/pricing/"
+      ]
+    },
+    "public_contact_emails": [],
+    "founders_and_leadership": [],
+    "linkedin_urls": [
+      {
+        "value": "https://www.linkedin.com/company/postman-platform",
+        "source_urls": [
+          "https://www.postman.com/",
+          "https://www.postman.com/pricing/",
+          "https://www.postman.com/product/"
+        ]
+      }
+    ],
+    "pricing_information": {
+      "has_public_pricing": true,
+      "model_summary": "Tiered plans including Free ($0), Solo ($9/mo billed annually), Team ($19/user/mo billed annually), and Enterprise (Contact Sales), with usage-based Postman Credit Units (PCU) and AI credits.",
+      "tiers": [
+        "Free",
+        "Solo",
+        "Team",
+        "Enterprise"
+      ],
+      "source_urls": [
+        "https://www.postman.com/pricing/"
+      ]
+    },
+    "technology_information": [
+      {
+        "name": "Model Context Protocol (MCP)",
+        "evidence": "Postman MCP server and MCP catalog of external servers",
+        "source_urls": [
+          "https://www.postman.com/product/"
+        ]
+      },
+      {
+        "name": "Spectral",
+        "evidence": "Spectral support for API governance rules",
+        "source_urls": [
+          "https://www.postman.com/pricing/",
+          "https://www.postman.com/product/"
+        ]
+      },
+      {
+        "name": "Playwright",
+        "evidence": "Playwright integration for user flow testing",
+        "source_urls": [
+          "https://www.postman.com/pricing/",
+          "https://www.postman.com/product/"
+        ]
+      },
+      {
+        "name": "Git",
+        "evidence": "Native Git support for versioning collections and specs",
+        "source_urls": [
+          "https://www.postman.com/pricing/",
+          "https://www.postman.com/product/"
+        ]
+      }
+    ],
+    "confidence_score": 0.95,
+    "evidence_completeness_score": 0.838,
+    "missing_or_uncertain_fields": [
+      "public_contact_emails",
+      "founders_and_leadership"
+    ]
+  },
+  "saved_path": "samples/postman.com.json"
+}

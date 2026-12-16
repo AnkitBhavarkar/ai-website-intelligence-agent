@@ -1,0 +1,552 @@
+[
+  {
+    "report_id": "postman-com-2a4ffd69",
+    "domain": "postman.com",
+    "normalized_url": "https://postman.com",
+    "generated_at": "2026-12-16T17:50:45.449873Z",
+    "status": "completed",
+    "crawler_used": "apify_fallback_playwright",
+    "pages_scraped": [
+      {
+        "url": "https://www.postman.com/",
+        "page_type": "home",
+        "status_code": 200,
+        "title": "API engineering for your agents",
+        "chars_extracted": 3044,
+        "error": null,
+        "blocked": false
+      },
+      {
+        "url": "https://www.postman.com/pricing/",
+        "page_type": "pricing",
+        "status_code": 200,
+        "title": "Plans & Pricing | Postman API Platform",
+        "chars_extracted": 11795,
+        "error": null,
+        "blocked": false
+      },
+      {
+        "url": "https://www.postman.com/product/",
+        "page_type": "company",
+        "status_code": 200,
+        "title": "Postman: API engineering for your agents",
+        "chars_extracted": 11122,
+        "error": null,
+        "blocked": false
+      }
+    ],
+    "scraped_pages_content": [],
+    "warnings": [
+      "Apify fallback to Playwright: Apify run KCuaA8eCM0X9kJZZQ ended with status TIMED-OUT after 122.2s: Crawled 2/69 pages, 0 failed requests, desired concurrency 2."
+    ],
+    "intelligence": {
+      "company_name": "Postman",
+      "company_overview": "Postman is an AI-native platform for API engineering that provides developers, teams, and autonomous AI agents with tools to design, test, document, mock, monitor, and govern APIs. The platform features a Context Graph for API discovery and relationship mapping, an API client, spec hub, mock servers, automated testing, and secure credential handling.",
+      "overview_sources": [
+        "https://www.postman.com/",
+        "https://www.postman.com/product/"
+      ],
+      "products_and_services": [
+        {
+          "name": "API Client",
+          "description": "Multi-protocol API client with built-in authentication, environments, variables, and request history.",
+          "source_urls": [
+            "https://www.postman.com/product/",
+            "https://www.postman.com/pricing/"
+          ]
+        },
+        {
+          "name": "Context Graph",
+          "description": "A structured, queryable map of APIs, collections, and relationships for agents and developers.",
+          "source_urls": [
+            "https://www.postman.com/",
+            "https://www.postman.com/pricing/",
+            "https://www.postman.com/product/"
+          ]
+        },
+        {
+          "name": "Fabric",
+          "description": "The AI-native gateway for AI, MCP, and API traffic, governing policy, identity, and scope at the edge.",
+          "source_urls": [
+            "https://www.postman.com/",
+            "https://www.postman.com/pricing/"
+          ]
+        },
+        {
+          "name": "Astropods",
+          "description": "The agent operating system that runs and controls AI agents in production with runtime, observability, and guardrails.",
+          "source_urls": [
+            "https://www.postman.com/",
+            "https://www.postman.com/pricing/"
+          ]
+        },
+        {
+          "name": "Fern",
+          "description": "The docs, SDK, and CLI layer that makes every API discoverable, typed, and callable.",
+          "source_urls": [
+            "https://www.postman.com/",
+            "https://www.postman.com/pricing/"
+          ]
+        },
+        {
+          "name": "Passport",
+          "description": "The credential proxy that lets developers and agents call approved APIs without holding secrets.",
+          "source_urls": [
+            "https://www.postman.com/",
+            "https://www.postman.com/pricing/"
+          ]
+        },
+        {
+          "name": "Spec Hub",
+          "description": "Hub for designing and importing API definitions and schemas.",
+          "source_urls": [
+            "https://www.postman.com/product/",
+            "https://www.postman.com/pricing/"
+          ]
+        },
+        {
+          "name": "Mock Servers",
+          "description": "Hosted and local mock servers to spin up mocks before the API exists.",
+          "source_urls": [
+            "https://www.postman.com/",
+            "https://www.postman.com/product/",
+            "https://www.postman.com/pricing/"
+          ]
+        },
+        {
+          "name": "Postman CLI",
+          "description": "Command-line tool to run collections, tests, and automated workflows from a terminal, CI pipeline, or coding agent.",
+          "source_urls": [
+            "https://www.postman.com/pricing/",
+            "https://www.postman.com/product/"
+          ]
+        },
+        {
+          "name": "Postman MCP Server",
+          "description": "Model Context Protocol server connecting AI agents to organization APIs.",
+          "source_urls": [
+            "https://www.postman.com/product/"
+          ]
+        }
+      ],
+      "target_audience_icp": [
+        {
+          "value": "Developers",
+          "source_urls": [
+            "https://www.postman.com/product/"
+          ]
+        },
+        {
+          "value": "QA Engineers",
+          "source_urls": [
+            "https://www.postman.com/product/"
+          ]
+        },
+        {
+          "value": "API and platform teams",
+          "source_urls": [
+            "https://www.postman.com/product/"
+          ]
+        },
+        {
+          "value": "Security and governance teams",
+          "source_urls": [
+            "https://www.postman.com/product/"
+          ]
+        },
+        {
+          "value": "Coding agents and AI agents",
+          "source_urls": [
+            "https://www.postman.com/",
+            "https://www.postman.com/product/"
+          ]
+        }
+      ],
+      "business_model": {
+        "value": "SaaS per-seat and usage-based pricing with Free, Solo, Team, and Enterprise plans, supplemented by Postman Credit Units (PCU) and AI credits.",
+        "source_urls": [
+          "https://www.postman.com/pricing/"
+        ]
+      },
+      "public_contact_emails": [],
+      "founders_and_leadership": [],
+      "linkedin_urls": [
+        {
+          "value": "https://www.linkedin.com/company/postman-platform",
+          "source_urls": [
+            "https://www.postman.com/",
+            "https://www.postman.com/pricing/",
+            "https://www.postman.com/product/"
+          ]
+        }
+      ],
+      "pricing_information": {
+        "has_public_pricing": true,
+        "model_summary": "Tiered plans including Free ($0), Solo ($9/mo billed annually), Team ($19/user/mo billed annually), and Enterprise (Contact Sales), with usage-based Postman Credit Units (PCU) and AI credits.",
+        "tiers": [
+          "Free",
+          "Solo",
+          "Team",
+          "Enterprise"
+        ],
+        "source_urls": [
+          "https://www.postman.com/pricing/"
+        ]
+      },
+      "technology_information": [
+        {
+          "name": "Model Context Protocol (MCP)",
+          "evidence": "Postman MCP server and MCP catalog of external servers",
+          "source_urls": [
+            "https://www.postman.com/product/"
+          ]
+        },
+        {
+          "name": "Spectral",
+          "evidence": "Spectral support for API governance rules",
+          "source_urls": [
+            "https://www.postman.com/pricing/",
+            "https://www.postman.com/product/"
+          ]
+        },
+        {
+          "name": "Playwright",
+          "evidence": "Playwright integration for user flow testing",
+          "source_urls": [
+            "https://www.postman.com/pricing/",
+            "https://www.postman.com/product/"
+          ]
+        },
+        {
+          "name": "Git",
+          "evidence": "Native Git support for versioning collections and specs",
+          "source_urls": [
+            "https://www.postman.com/pricing/",
+            "https://www.postman.com/product/"
+          ]
+        }
+      ],
+      "confidence_score": 0.95,
+      "evidence_completeness_score": 0.838,
+      "missing_or_uncertain_fields": [
+        "public_contact_emails",
+        "founders_and_leadership"
+      ]
+    },
+    "saved_path": "samples/postman.com.json"
+  },
+  {
+    "report_id": "supabase-com-e39f4016",
+    "domain": "supabase.com",
+    "normalized_url": "https://supabase.com",
+    "generated_at": "2026-12-16T18:02:53.059873Z",
+    "status": "completed",
+    "crawler_used": "apify",
+    "pages_scraped": [
+      {
+        "url": "https://supabase.com/",
+        "page_type": "home",
+        "status_code": 200,
+        "title": "Supabase | The Postgres Development Platform",
+        "chars_extracted": 8890,
+        "error": null,
+        "blocked": false
+      },
+      {
+        "url": "https://supabase.com/events",
+        "page_type": "other",
+        "status_code": 200,
+        "title": "View all Supabase events and meetups.",
+        "chars_extracted": 464,
+        "error": null,
+        "blocked": false
+      },
+      {
+        "url": "https://supabase.com/changelog",
+        "page_type": "other",
+        "status_code": 200,
+        "title": "Changelog",
+        "chars_extracted": 11886,
+        "error": null,
+        "blocked": false
+      }
+    ],
+    "scraped_pages_content": [
+      {
+        "url": "https://supabase.com/",
+        "title": "Supabase | The Postgres Development Platform",
+        "meta_description": "Build production-grade applications with a Postgres database, Authentication, instant APIs, Realtime, Functions, Storage and Vector embeddings. Start for free.",
+        "clean_text": "Supabase | The Postgres Development Platform\n\n[Skip to content](https://supabase.com/#main)\n\n[Sign in](https://supabase.com/dashboard/sign-in)[Start your project](https://supabase.com/dashboard/sign-up)\n\n[Dashboard](https://supabase.com/dashboard/projects)\n\n# Build in a weekendScale to millions\n\nStart your project with a Postgres database. Add Authentication, Data APIs, Edge Functions, Realtime Data, Storage, and Vector embeddings.\n\n[Start your project](https://supabase.com/dashboard/sign-up)[Request a demo](https://supabase.com/contact/sales)\n\n[\n\n## Postgres Database\n\nEvery project is **a full Postgres database**, the world's most trusted relational database.\n\n*   100% portable\n*   Built-in Auth with RLS\n*   Easy to extend\n\n![Supabase Postgres database](/_next/image?url=%2Fimages%2Findex%2Fproducts%2Fdatabase-dark.png&w=3840&q=100&dpl=dpl_7z2MNt9Agg87LCUsVATUtTPfyb6U)![Supabase Postgres database](/_next/image?url=%2Fimages%2Findex%2Fproducts%2Fdatabase-light.png&w=3840&q=100&dpl=dpl_7z2MNt9Agg87LCUsVATUtTPfyb6U)\n\n\n\n\n\n](https://supabase.com/database)[\n\n## Authentication\n\n**Add user sign ups and logins**,  \nsecuring your data with Row Level Security.\n\n![Supabase Authentication user db rows](/images/index/products/auth.svg?dpl=dpl_7z2MNt9Agg87LCUsVATUtTPfyb6U)![Supabase Authentication user db rows](/images/index/products/auth-active.svg?dpl=dpl_7z2MNt9Agg87LCUsVATUtTPfyb6U)![Supabase Authentication user db rows](/images/index/products/auth-light.svg?dpl=dpl_7z2MNt9Agg87LCUsVATUtTPfyb6U)![Supabase Authentication user db rows](/images/index/products/auth-active-light.svg?dpl=dpl_7z2MNt9Agg87LCUsVATUtTPfyb6U)\n\n\n\n\n\n](https://supabase.com/auth)[\n\n## Edge Functions\n\nEasily write custom code  \n**without deploying or scaling servers.**\n\n![Supabase Edge Functions globe](/images/index/products/edge-functions-dark.svg?dpl=dpl_7z2MNt9Agg87LCUsVATUtTPfyb6U)![Supabase Edge Functions globe](/images/index/products/edge-functions-light.svg?dpl=dpl_7z2MNt9Agg87LCUsVATUtTPfyb6U)\n\n$supabasefunctions deploy\n\n\n\n\n\n](https://supabase.com/edge-functions)[\n\n## Storage\n\n**Store, organize, and serve**  \nlarge files, from videos to images.\n\n\n\n\n\n](https://supabase.com/storage)[\n\n## Realtime\n\n**Build multiplayer experiences**  \nwith real-time data synchronization.\n\n![Supabase Realtime](/images/index/products/realtime-dark.svg?dpl=dpl_7z2MNt9Agg87LCUsVATUtTPfyb6U)![Supabase Realtime](/images/index/products/realtime-light.svg?dpl=dpl_7z2MNt9Agg87LCUsVATUtTPfyb6U)\n\n\n\n\n\n](https://supabase.com/realtime)[\n\n## Vector\n\nIntegrate your favorite ML-models to  \n**store, index and search vector embeddings**.\n\n*   OpenAI\n*   Hugging Face\n\n![Supabase Vector graph](/images/index/products/vector-dark.svg?dpl=dpl_7z2MNt9Agg87LCUsVATUtTPfyb6U)![Supabase Vector graph](/images/index/products/vector-light.svg?dpl=dpl_7z2MNt9Agg87LCUsVATUtTPfyb6U)\n\n\n\n\n\n](https://supabase.com/modules/vector)[\n\n## Data APIs\n\nInstant ready-to-use **REST APIs**.\n\n![Supabase restful DataAPIs](/images/index/products/data-apis-lines-dark.svg?dpl=dpl_7z2MNt9Agg87LCUsVATUtTPfyb6U)![Supabase restful DataAPIs](/images/index/products/data-apis-lines-light.svg?dpl=dpl_7z2MNt9Agg87LCUsVATUtTPfyb6U)\n\n![Supabase restful DataAPIs](/images/index/products/data-apis-lines-dark.svg?dpl=dpl_7z2MNt9Agg87LCUsVATUtTPfyb6U)![Supabase restful DataAPIs](/images/index/products/data-apis-lines-light.svg?dpl=dpl_7z2MNt9Agg87LCUsVATUtTPfyb6U)\n\n![Supabase restful DataAPIs](/images/index/products/data-apis-lines-dark.svg?dpl=dpl_7z2MNt9Agg87LCUsVATUtTPfyb6U)![Supabase restful DataAPIs](/images/index/products/data-apis-lines-light.svg?dpl=dpl_7z2MNt9Agg87LCUsVATUtTPfyb6U)\n\n![Supabase restful DataAPIs](/images/index/products/data-apis-dark.svg?dpl=dpl_7z2MNt9Agg87LCUsVATUtTPfyb6U)![Supabase restful DataAPIs](/images/index/products/data-apis-light.svg?dpl=dpl_7z2MNt9Agg87LCUsVATUtTPfyb6U)\n\n\n\n\n\n](https://supabase.com/docs/guides/api)\n\nUse one or all. Best of breed products. Integrated as a platform.\n\nTrusted by fast-growing companies worldwide\n\n### Stay productive and manage your app  \nwithout leaving the dashboard\n\nTable EditorSQL EditorRLS Policies\n\n### Use Supabase with React\n\n```\nimport { createClient } from '@supabase/supabase-js'\n\nconst supabase = createClient(\n  process.env.SUPABASE_URL,\n  process.env.SUPABASE_ANON_KEY\n)\n\nexport default function App() {\n  const [todos, setTodos] = useState([])\n\n  useEffect(() => {\n    supabase.from('todos').select('*')\n      .then(({ data }) => setTodos(data))\n  }, [])\n\n  return <TodoList items={todos} />\n}\n```\n\n```\nimport { createClient } from '@supabase/supabase-js'\n\nconst supabase = createClient(\n  process.env.SUPABASE_URL,\n  process.env.SUPABASE_ANON_KEY\n)\n\nexport default function App() {\n  const [todos, setTodos] = useState([])\n\n  useEffect(() => {\n    supabase.from('todos').select('*')\n      .then(({ data }) => setTodos(data))\n  }, [])\n\n  return <TodoList items={todos} />\n}\n```\n\n[Read docs for React](https://supabase.com/docs/guides/getting-started/quickstarts/reactjs)\n\n### Kickstart your next project  \nwith production ready templates\n\n[View all examples](https://supabase.com/docs/guides/examples)\n\n[\n\n![](/images/logos/frameworks/stripe.svg)\n\n#### Stripe Subscriptions Starter\n\nThe all-in-one subscription starter kit for high-performance SaaS applications, powered by Stripe, Supabase, and Vercel.\n\n](https://github.com/supabase-community/nextjs-subscription-payments)[\n\n![](/images/logos/frameworks/nextjs.svg)\n\n#### Next.js Starter\n\nA Next.js App Router template configured with cookie-based auth using Supabase, TypeScript and Tailwind CSS.\n\n](https://github.com/vercel/next.js/tree/canary/examples/with-supabase)\n\n[\n\n![](/images/logos/frameworks/openai.svg)\n\n#### AI Chatbot\n\nAn open-source AI chatbot app template built with Next.js, the Vercel AI SDK, OpenAI, and Supabase.\n\n](https://github.com/supabase-community/vercel-ai-chatbot)[\n\n![](/images/logos/frameworks/langchain.svg)\n\n#### LangChain + Next.js Starter\n\nStarter template and example use-cases for LangChain projects in Next.js, including chat, agents, and retrieval.\n\n](https://github.com/langchain-ai/langchain-nextjs-template)[\n\n![](/images/logos/frameworks/flutter.svg)\n\n#### Flutter User Management\n\nGet started with Supabase and Flutter by building a user management app with auth, file storage, and database.\n\n](https://github.com/supabase/supabase/tree/master/examples/user-management/flutter-user-management)[\n\n![](/images/logos/frameworks/expo.svg)\n\n#### Expo React Native Starter\n\n...[key sections preserved]...\n![Thiago Peres, Founder & CTO, Rally](/images/blog/avatars/thiago-peres-rally.jpeg)\nThiago Peres, Founder & CTO, Rally\n![Bryan Byrne, Product Manager, Lovable](/images/blog/avatars/bryan-byrne-lovable.jpeg)\nBryan Byrne, Product Manager, Lovable\nEmpowering 2,000+ employees to build production software with AI.\nThe thing that makes everything possible, all of our rapid development now and AI-generated or assisted development, is Supabase. That's the giant whose shoulders we can stand on.\n![Seth Siegler, Chief Innovation Officer, eXp Realty](/images/blog/avatars/seth-siegler.jpg)\nSeth Siegler, Chief Innovation Officer, eXp Realty\n![Kris Woods, CTO, Phoenix Energy](/images/blog/avatars/kris-woods-phoenix-energy.jpg)\nKris Woods, CTO, Phoenix Energy\nScaled from zero to $10M ARR on a single Postgres-backed platform.\n![Yasser Elsaid, Founder and CEO, Chatbase](/images/blog/avatars/yasser-elsaid-chatbase.jpeg)\nYasser Elsaid, Founder and CEO, Chatbase\n![Thiago Peres, Founder & CTO, Rally](/images/blog/avatars/thiago-peres-rally.jpeg)\nThiago Peres, Founder & CTO, Rally\nWorking with @supabase has been one of the best dev experiences I've had lately. Incredibly easy to set up, great documentation, and so many fewer hoops to jump through than the competition. I definitely plan to use it on any and all future projects.\nI\u2019ve always used Supabase just as a database. Yesterday, I helped debug a founder\u2019s vibe-coding project built with React + React Router \u2014 no backend server. The \u201cbackend\u201d was entirely Supabase Edge Functions as the API. First time using Supabase this way. Impressive.\nOkay, I finally tried Supabase today and wow... why did I wait so long? \ud83d\ude05 Went from 'how do I even start' to having auth + database + real-time updates working in like 20 minutes. Sometimes the hype is actually justified! #Supabase\nSupabase is the best product experience I've had in years. Not just tech - taste. From docs to latency to the URL structure that makes you think \"oh, that's obvious\" Feels like every other platform should study how they built it @supabase I love you\nLoving #Supabase MCP. Claude Code would not only plan what data we should save but also figure out a migration script by checking what the schema looks like on Supabase via MCP.\n[Start your project](https://supabase.com/dashboard/sign-up)[Request a demo](https://supabase.com/contact/sales)",
+        "emails": [],
+        "linkedin_urls": []
+      },
+      {
+        "url": "https://supabase.com/events",
+        "title": "View all Supabase events and meetups.",
+        "meta_description": "Find all the upcoming events, webinars and meetups hosted by supabase and its community.",
+        "clean_text": "View all Supabase events and meetups.\n\n[Skip to content](https://supabase.com/events#main)\n\n[Sign in](https://supabase.com/dashboard/sign-in)[Start your project](https://supabase.com/dashboard/sign-up)\n\n[Dashboard](https://supabase.com/dashboard/projects)\n\n# Supabase Events\n\nExplore upcoming events and on-demand recordings.\n\nAll (0)\n\nConference (0)\n\nCommunity Event (0)\n\nMeetup (0)\n\nWorkshop (0)\n\nHackathon (0)\n\nWebinar (0)\n\nOn-demand (9)\n\nOops! No events found.",
+        "emails": [],
+        "linkedin_urls": []
+      },
+      {
+        "url": "https://supabase.com/changelog",
+        "title": "Changelog",
+        "meta_description": "New updates and improvements to Supabase",
+        "clean_text": "Changelog\n\n[Skip to content](https://supabase.com/changelog#main)\n\n[Sign in](https://supabase.com/dashboard/sign-in)[Start your project](https://supabase.com/dashboard/sign-up)\n\n[Dashboard](https://supabase.com/dashboard/projects)\n\n# Changelog\n\nNew updates and product improvements\n\nHide filters\n\n[\n\nRSS](https://supabase.com/changelog-rss.xml)\n\nCopy as Markdown\n\nSearch changelog\n\nChange types\n\nBreaking Change\n\nDeprecation\n\nNew Feature\n\nImprovement\n\nBug Fix\n\nSecurity\n\nPolicy\n\nProducts\n\nAI\n\nAuth\n\nCLI\n\nCompliance\n\nData APIs\n\nDatabase\n\nDev Workflows\n\nETL\n\nEdge Functions\n\nNetworking\n\nObservability\n\nPlatform\n\nRealtime\n\nReplication\n\nSecurity\n\nStorage\n\nStudio\n\nVector\n\nsupabase-flutter\n\nsupabase-js\n\nsupabase-py\n\nsupabase-react\n\nsupabase-swift\n\nProduct stage\n\nPrivate Alpha\n\nPublic Alpha\n\nBeta\n\nPublic Beta\n\nGeneral Availability\n\nSelf-hosted\n\nAffects self-hosted\n\nDoesn't affect self-hosted\n\n[\n\n### Edge Functions: Skip unchanged deploys\n\n](https://supabase.com/changelog/edge-functions-skip-unchanged-deploys)\n\nDec 14, 2026\n\n[\n\nImprovement\n\n](https://supabase.com/changelog?types=improvement)\n\nThe Management API `/deploy` endpoint now checks whether a function's source changed before it processes the bundle. If nothing changed, the endpoint returns early and skips vendor fetching, compression, and saving the bundle. Redeploying unchanged functions is faster, which helps projects that redeploy many functions often.\n\nFunction metadata has a new `source_sha256` field. It differs from the existing `ezbr_sha256` which is only calculated after the bundle is built and compressed, so a different platform (CLI, API, or Branching) doesn't always give the same checksum. Instead, the `source_sha256` is calculated only from the source files and the function metadata, so the same code always gives the same value. To check whether a function's source changed, use `source_sha256` and not `ezbr_sha256`.\n\nA function is skipped when its source matches the stored `source_sha256`, so the first deploy after this release still bundles and stores the value. Because unchanged source is skipped, a function whose vendor imports don't specify an exact version, such as `npm:@supabase/server` (which resolves to the latest release), is not rebundled on redeploy and keeps the dependency versions from its last bundle. To pick up newer versions, pin an exact vendor version (for example `npm:@supabase/server@^1`) or deploy with [`/deploy?forceBundle=true`](https://api.supabase.com/api/v1#tag/edge-functions/POST/v1/projects/%7Bref%7D/functions/deploy.query.forceBundle).\n\nOn `/deploy`, the function version only increases when the source changes or when you set `forceBundle=true`. When it happens, the function is bundled and the response returns the new `source_sha256` and version, as before.\n\n[\n\nEdge Functions\n\n](https://supabase.com/changelog?tags=edge%20functions)\n\n[\n\n### Realtime Replay is generally available\n\n](https://supabase.com/changelog/realtime-replay-ga)\n\nDec 11, 2026\n\n[\n\nNew Feature\n\n](https://supabase.com/changelog?types=new-feature)\n\n[Realtime Replay](https://supabase.com/features/realtime-replay) is generally available. Broadcast from anywhere, persist, and replay.\n\nBefore this release, Replay only returned messages from Broadcast from Database. Now you can opt in to persist messages that you send over WebSocket or the REST API. Realtime stores each one as a row in `realtime.messages`, a table in your own Postgres database. A client that joins a private channel with `replay` gets the most recent messages first, from every source. You do not have to write and maintain your own code, tables, or triggers to store and replay messages.\n\n## What's new[](https://supabase.com/changelog#whats-new)\n\n*   Persist messages from WebSocket and the REST API. Add `persist: true` to keep a message for 72 hours, or `persist: { ttl }` for a shorter time, in seconds.\n*   Replay messages from Broadcast from Database, WebSocket, and the REST API.\n*   Decide who can persist with a `persistence` RLS policy, separate from the `broadcast` policy. You choose who can broadcast and who can persist.\n*   Get the result of each write. With `ack: true`, `send()` resolves to `'ok'` after Realtime stores the message, or to an [error code](https://supabase.com/docs/guides/realtime/error_codes).\n*   Get more history on join. A client that joins with `replay` can set `limit` to at most 100 messages. The maximum was 25 before this release.\n*   Replay messages with binary payloads, not only JSON.\n\n## What you can build[](https://supabase.com/changelog#what-you-can-build)\n\n*   Catch up after a disconnect. A phone goes offline, a browser tab sleeps, or a network drops. When the client joins again, it replays what it missed.\n*   Give late joiners context. A user who joins a chat room, a live event feed, or a dashboard gets the latest messages first.\n*   Show what is new right now. Persist news items, scores, or status updates with a short `ttl`. A client that joins sees the latest ones, and Replay stops returning each one after its `ttl` passes.\n*   Replay a session step by step. Persist each step of a multiplayer session, such as a durable AI agent run, a chat, or a game. Replay the steps to a new viewer, in send order.\n*   Moderate messages after you send them. Delete a row to remove a message, or update its `payload` to edit it. Clients that join later replay the corrected history.\n*   Analyze recent traffic with SQL. Join `realtime.messages` on `topic` against your own tables, for example to count messages per room or per event in the last hour.\n\n## Get started[](https://supabase.com/changelog#get-started)\n\nStore chat messages with `persist`.\n\n`   1  const room = supabase.channel('room:1', { config: { private: true, broadcast: { ack: true } } })    2      3  room.subscribe(async (status) => {    4  if (status !== 'SUBSCRIBED') return    5  await room.send({ type: 'broadcast', event: 'message', payload: { text: 'Hello' }, persist: true }) // 72 hours    6  await room.send({ type: 'broadcast', event: 'message', payload: { text: 'Live Q&A is open' }, persist: { ttl: 3600 } }) // 1 hour    7  })            `\n\nA client that joins later or reconnects with `replay` gets the stored messages first, then live ones.\n\n`   1  const since = Date.now() - 60 * 60 * 1000 // the last hour    2      3  supabase    4  .channel('room:1', { config: { private: true, broadcast: { replay: { since, limit: 100 } } } })    5  .on('broadcast', { event: 'message' }, ({ payload, meta }) => console.log(meta?.replayed ? 'Replayed' : 'Live', payload))    6  .subscribe()            `\n\n...[key sections preserved]...\n*   For the current status of every client library, see the [SDK Capability Matrix](https://supabase.github.io/sdk/#area-realtime).\n*   Broadcast from Database has no `ttl`, no `ack`, and no `persistence` policy check.\n*   The batch REST endpoint does not support `persist`.\nNew Feature\n](https://supabase.com/changelog?types=new-feature)\nThe Supabase Terraform provider is now maintained by the Supabase SDK team, and it is in Beta. v1.12.0 is the first feature release published under Supabase ownership.\nThe provider lets you manage Supabase projects, settings, branches, API keys, and Edge Functions as code. Community contributors built it and have kept it going since v1.0.0 in February 2024. Thank you to everyone who wrote code, filed issues, and reviewed pull requests.\nThe provider keeps its 1.x version numbers and its history of more than 20 releases. Beta describes the level of support and quality from here on.\n*   We are working to make the provider more stable. We plan to ship breaking changes only in the next major version.\nNew Feature\n](https://supabase.com/changelog?types=new-feature)\n### \\[Private Alpha\\] Database Token Access for Trusted Partners\n](https://supabase.com/changelog/database-token-access-trusted-partners)\nTrusted Partner OAuth integrations can now connect to your Supabase database with their own role and a short-lived token instead of your database password. Database Token Access is invite only.\nNew Feature\n](https://supabase.com/changelog?types=new-feature)\nPlatform\n](https://supabase.com/changelog?tags=platform)[\nDatabase\n](https://supabase.com/changelog?tags=database)\nNew Feature\n](https://supabase.com/changelog?types=new-feature)\nNew Feature\n](https://supabase.com/changelog?types=new-feature)\nPlatform\n](https://supabase.com/changelog?tags=platform)[\nNew Feature\n](https://supabase.com/changelog?types=new-feature)\nSupabase Storage now supports Object Versioning and Lifecycle Policies in public alpha. Turn on versioning for a bucket to recover overwritten or deleted files.\nNew Feature\n](https://supabase.com/changelog?types=new-feature)\n### Breaking Change: First official release of the Kotlin SDK moves supabase-kt to io.supabase (public alpha)\nsupabase-kt is now an official Supabase SDK. Its first official release, v4, moves to the io.supabase Maven group and package. The API is the same. Nothing changes until you upgrade.\n### Data API: Faster JWT verification\n](https://supabase.com/changelog/data-api-faster-jwt-verification)\nThe Data API now verifies ES256-signed JWTs about nine times faster, cutting verification time by about 89%. Available in all regions. Upgrade your project to get it.\nData APIs\n](https://supabase.com/changelog?tags=data%20apis)\nsupabase-swift v3 public alpha adds typed database queries and one API shape across every module. Nothing changes until you upgrade. Check the changes the compiler misses.\nNew Feature\n](https://supabase.com/changelog?types=new-feature)\nSave and reuse filter combinations in Unified Logs from the sidebar, with built-in presets for errors, failed requests, and database health.\nNew Feature\n](https://supabase.com/changelog?types=new-feature)\nNew Feature\n](https://supabase.com/changelog?types=new-feature)\nRegister any OIDC provider for third-party auth from the Dashboard. Add its issuer URL on the Third-Party Auth page, and manage or delete custom issuers added through the Management API.\nNew Feature\n](https://supabase.com/changelog?types=new-feature)\n### Merging a branch now requires Production Branches read-write\n](https://supabase.com/changelog/branch-merge-requires-production-write)\nMerging a Supabase branch through the Management API or MCP now requires a scoped access token with Production Branches read-write. Development-only tokens get a permission error.\nPlatform\n](https://supabase.com/changelog?tags=platform)\n### Breaking Change: supabase-flutter v3 brings type safety to the whole API surface\n### Upgrade Postgres to fix local time for Vancouver, Edmonton, and Casablanca\nOlder Supabase Postgres versions return wrong local times for America/Vancouver, America/Edmonton, and Africa/Casablanca. Upgrade to 15.19.0.003 or 17.11.0.003 or later to fix it.\nDatabase\n](https://supabase.com/changelog?tags=database)\nNew Feature\n](https://supabase.com/changelog?types=new-feature)\nNew Feature\n](https://supabase.com/changelog?types=new-feature)\nNew Feature\n](https://supabase.com/changelog?types=new-feature)\n### OpenTelemetry traces and metrics in the Supabase .NET SDK\n](https://supabase.com/changelog/dotnet-opentelemetry-support)\nThe .NET SDK now emits traces and metrics for Auth, Postgrest, Storage, and Functions. Collect them with OpenTelemetry and export to any observability backend.\nNew Feature\n](https://supabase.com/changelog?types=new-feature)\n### An outdated subset of TLS 1.2 ciphers will be disabled on project HTTP APIs\nSupabase will be disabling a subset of TLS 1.2 ciphers on project HTTP APIs on November 10, 2026. Clients that don't support modern standards (<0.0001% of Supabase traffic) will fail to connect.\nData APIs\n](https://supabase.com/changelog?tags=data%20apis)[\nNew Feature\n](https://supabase.com/changelog?types=new-feature)\n### ASP.NET Core dependency injection for the Supabase .NET SDK",
+        "emails": [],
+        "linkedin_urls": []
+      }
+    ],
+    "warnings": [],
+    "intelligence": {
+      "company_name": "Supabase",
+      "company_overview": "Supabase is a Postgres development platform that provides a full Postgres database along with built-in Authentication, Edge Functions, Object Storage, Realtime data synchronization, Vector embeddings, and instant Data APIs.",
+      "overview_sources": [
+        "https://supabase.com/"
+      ],
+      "products_and_services": [
+        {
+          "name": "Postgres Database",
+          "description": "Every project is a full Postgres database with 100% portability, built-in Auth with RLS, and easy extensibility.",
+          "source_urls": [
+            "https://supabase.com/"
+          ]
+        },
+        {
+          "name": "Authentication",
+          "description": "Add user sign ups and logins, securing data with Row Level Security.",
+          "source_urls": [
+            "https://supabase.com/"
+          ]
+        },
+        {
+          "name": "Edge Functions",
+          "description": "Easily write custom code without deploying or scaling servers.",
+          "source_urls": [
+            "https://supabase.com/"
+          ]
+        },
+        {
+          "name": "Storage",
+          "description": "Store, organize, and serve large files, from videos to images.",
+          "source_urls": [
+            "https://supabase.com/"
+          ]
+        },
+        {
+          "name": "Realtime",
+          "description": "Build multiplayer experiences with real-time data synchronization.",
+          "source_urls": [
+            "https://supabase.com/"
+          ]
+        },
+        {
+          "name": "Vector",
+          "description": "Integrate favorite ML-models to store, index and search vector embeddings.",
+          "source_urls": [
+            "https://supabase.com/"
+          ]
+        },
+        {
+          "name": "Data APIs",
+          "description": "Instant ready-to-use REST APIs.",
+          "source_urls": [
+            "https://supabase.com/"
+          ]
+        }
+      ],
+      "target_audience_icp": [
+        {
+          "value": "Developers building production-grade applications",
+          "source_urls": [
+            "https://supabase.com/"
+          ]
+        }
+      ],
+      "business_model": {
+        "value": "Freemium / usage-based developer platform with self-serve signup and custom enterprise demo options.",
+        "source_urls": [
+          "https://supabase.com/"
+        ]
+      },
+      "public_contact_emails": [],
+      "founders_and_leadership": [],
+      "linkedin_urls": [],
+      "pricing_information": {
+        "has_public_pricing": false,
+        "model_summary": "Start for free option available.",
+        "tiers": [],
+        "source_urls": [
+          "https://supabase.com/"
+        ]
+      },
+      "technology_information": [
+        {
+          "name": "PostgreSQL",
+          "evidence": "Every project is a full Postgres database, the world's most trusted relational database.",
+          "source_urls": [
+            "https://supabase.com/"
+          ]
+        },
+        {
+          "name": "React",
+          "evidence": "Use Supabase with React / import { createClient } from '@supabase/supabase-js'",
+          "source_urls": [
+            "https://supabase.com/"
+          ]
+        },
+        {
+          "name": "OpenAI",
+          "evidence": "Integrate your favorite ML-models to store, index and search vector embeddings. OpenAI",
+          "source_urls": [
+            "https://supabase.com/"
+          ]
+        },
+        {
+          "name": "Hugging Face",
+          "evidence": "Integrate your favorite ML-models to store, index and search vector embeddings... Hugging Face",
+          "source_urls": [
+            "https://supabase.com/"
+          ]
+        },
+        {
+          "name": "Terraform",
+          "evidence": "The Supabase Terraform provider is now maintained by the Supabase SDK team",
+          "source_urls": [
+            "https://supabase.com/changelog"
+          ]
+        }
+      ],
+      "confidence_score": 0.85,
+      "evidence_completeness_score": 0.788,
+      "missing_or_uncertain_fields": [
+        "public_contact_emails",
+        "founders_and_leadership",
+        "linkedin_urls",
+        "pricing_information.tiers"
+      ]
+    },
+    "saved_path": "samples/supabase.com.json"
+  },
+  {
+    "report_id": "vapi-ai-6f48d568",
+    "domain": "vapi.ai",
+    "normalized_url": "https://vapi.ai",
+    "generated_at": "2026-12-16T17:53:32.644174Z",
+    "status": "completed",
+    "crawler_used": "apify",
+    "pages_scraped": [
+      {
+        "url": "https://vapi.ai/",
+        "page_type": "home",
+        "status_code": 200,
+        "title": "Vapi - Build Advanced Voice AI Agents",
+        "chars_extracted": 4434,
+        "error": null,
+        "blocked": false
+      },
+      {
+        "url": "https://vapi.ai/agent-loop",
+        "page_type": "other",
+        "status_code": 200,
+        "title": "Agent Loop - Vapi",
+        "chars_extracted": 404,
+        "error": null,
+        "blocked": false
+      },
+      {
+        "url": "https://vapi.ai/customers",
+        "page_type": "other",
+        "status_code": 200,
+        "title": "Vapi Customers",
+        "chars_extracted": 136,
+        "error": null,
+        "blocked": false
+      }
+    ],
+    "scraped_pages_content": [],
+    "warnings": [],
+    "intelligence": {
+      "company_name": "Vapi",
+      "company_overview": "Vapi provides a platform for developers and enterprises to build, test, and deploy advanced conversational voice AI agents with orchestration, real-time monitoring, and enterprise-grade configurability.",
+      "overview_sources": [
+        "https://vapi.ai/"
+      ],
+      "products_and_services": [
+        {
+          "name": "Voice AI Agents Platform",
+          "description": "Platform for building, testing, and deploying conversational voice AI agents in minutes, handling infrastructure, telephony, and integrations.",
+          "source_urls": [
+            "https://vapi.ai/"
+          ]
+        },
+        {
+          "name": "Agent Loop",
+          "description": "Self-improving agents that score every call against goals, draft and test fixes, and ship them to live traffic.",
+          "source_urls": [
+            "https://vapi.ai/agent-loop"
+          ]
+        }
+      ],
+      "target_audience_icp": [
+        {
+          "value": "Developers creating conversational voice AI",
+          "source_urls": [
+            "https://vapi.ai/"
+          ]
+        },
+        {
+          "value": "Enterprises and Fortune 100 companies needing scalable infrastructure and support",
+          "source_urls": [
+            "https://vapi.ai/"
+          ]
+        }
+      ],
+      "business_model": null,
+      "public_contact_emails": [],
+      "founders_and_leadership": [
+        {
+          "name": "Jason Mitura",
+          "role": "VP of Software Development",
+          "linkedin_url": null,
+          "source_urls": [
+            "https://vapi.ai/"
+          ]
+        },
+        {
+          "name": "Alejandro Maza",
+          "role": "Chief Product & AI Officer",
+          "linkedin_url": null,
+          "source_urls": [
+            "https://vapi.ai/"
+          ]
+        }
+      ],
+      "linkedin_urls": [],
+      "pricing_information": {
+        "has_public_pricing": false,
+        "model_summary": null,
+        "tiers": [],
+        "source_urls": []
+      },
+      "technology_information": [
+        {
+          "name": "OAuth2",
+          "evidence": "OAuth2 for secure integrations",
+          "source_urls": [
+            "https://vapi.ai/"
+          ]
+        }
+      ],
+      "confidence_score": 0.85,
+      "evidence_completeness_score": 0.738,
+      "missing_or_uncertain_fields": [
+        "business_model",
+        "public_contact_emails",
+        "linkedin_urls",
+        "pricing_information"
+      ]
+    },
+    "saved_path": "samples/vapi.ai.json"
+  }
+]

@@ -1,0 +1,121 @@
+{
+  "report_id": "vapi-ai-6f48d568",
+  "domain": "vapi.ai",
+  "normalized_url": "https://vapi.ai",
+  "generated_at": "2026-12-16T17:53:32.644174Z",
+  "status": "completed",
+  "crawler_used": "apify",
+  "pages_scraped": [
+    {
+      "url": "https://vapi.ai/",
+      "page_type": "home",
+      "status_code": 200,
+      "title": "Vapi - Build Advanced Voice AI Agents",
+      "chars_extracted": 4434,
+      "error": null,
+      "blocked": false
+    },
+    {
+      "url": "https://vapi.ai/agent-loop",
+      "page_type": "other",
+      "status_code": 200,
+      "title": "Agent Loop - Vapi",
+      "chars_extracted": 404,
+      "error": null,
+      "blocked": false
+    },
+    {
+      "url": "https://vapi.ai/customers",
+      "page_type": "other",
+      "status_code": 200,
+      "title": "Vapi Customers",
+      "chars_extracted": 136,
+      "error": null,
+      "blocked": false
+    }
+  ],
+  "scraped_pages_content": [],
+  "warnings": [],
+  "intelligence": {
+    "company_name": "Vapi",
+    "company_overview": "Vapi provides a platform for developers and enterprises to build, test, and deploy advanced conversational voice AI agents with orchestration, real-time monitoring, and enterprise-grade configurability.",
+    "overview_sources": [
+      "https://vapi.ai/"
+    ],
+    "products_and_services": [
+      {
+        "name": "Voice AI Agents Platform",
+        "description": "Platform for building, testing, and deploying conversational voice AI agents in minutes, handling infrastructure, telephony, and integrations.",
+        "source_urls": [
+          "https://vapi.ai/"
+        ]
+      },
+      {
+        "name": "Agent Loop",
+        "description": "Self-improving agents that score every call against goals, draft and test fixes, and ship them to live traffic.",
+        "source_urls": [
+          "https://vapi.ai/agent-loop"
+        ]
+      }
+    ],
+    "target_audience_icp": [
+      {
+        "value": "Developers creating conversational voice AI",
+        "source_urls": [
+          "https://vapi.ai/"
+        ]
+      },
+      {
+        "value": "Enterprises and Fortune 100 companies needing scalable infrastructure and support",
+        "source_urls": [
+          "https://vapi.ai/"
+        ]
+      }
+    ],
+    "business_model": null,
+    "public_contact_emails": [],
+    "founders_and_leadership": [
+      {
+        "name": "Jason Mitura",
+        "role": "VP of Software Development",
+        "linkedin_url": null,
+        "source_urls": [
+          "https://vapi.ai/"
+        ]
+      },
+      {
+        "name": "Alejandro Maza",
+        "role": "Chief Product & AI Officer",
+        "linkedin_url": null,
+        "source_urls": [
+          "https://vapi.ai/"
+        ]
+      }
+    ],
+    "linkedin_urls": [],
+    "pricing_information": {
+      "has_public_pricing": false,
+      "model_summary": null,
+      "tiers": [],
+      "source_urls": []
+    },
+    "technology_information": [
+      {
+        "name": "OAuth2",
+        "evidence": "OAuth2 for secure integrations",
+        "source_urls": [
+          "https://vapi.ai/"
+        ]
+      }
+    ],
+    "confidence_score": 0.85,
+    "evidence_completeness_score": 0.738,
+    "missing_or_uncertain_fields": [
+      "business_model",
+      "public_contact_emails",
+      "linkedin_urls",
+      "pricing_information"
+    ]
+  },
+  "saved_path": "samples/vapi.ai.json"
+}
