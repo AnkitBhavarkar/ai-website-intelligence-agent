@@ -1,127 +1,446 @@
-# AI Website Intelligence Agent
+# 🚀 AI Website Intelligence Agent
 
-A production-ready full-stack application that accepts any public company domain, renders its JavaScript-heavy pages using **Playwright**, discovers relevant company pages (About, Company, Team, Contact, Products, Pricing), cleans the HTML with **BeautifulSoup**, extracts structured, evidence-backed company intelligence with the **Google Gemini API**, validates everything with **Pydantic**, persists reports as JSON, and visualizes them in a **React + TypeScript** dashboard.
+<p align="center">
+  <strong>Autonomous Website Crawling • AI-Powered Extraction • Structured Company Intelligence</strong>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.12-blue?logo=python" />
+  <img src="https://img.shields.io/badge/FastAPI-Backend-009688?logo=fastapi" />
+  <img src="https://img.shields.io/badge/React-TypeScript-61DAFB?logo=react" />
+  <img src="https://img.shields.io/badge/AI-Gemini-4285F4?logo=google" />
+  <img src="https://img.shields.io/badge/Crawler-Apify-orange" />
+  <img src="https://img.shields.io/badge/Browser-Playwright-2EAD33?logo=playwright" />
+</p>
 
 ---
 
-## Architecture
+## 📌 Overview
 
+A production-ready full-stack application that accepts any public company domain, crawls its website, discovers relevant company pages, processes website content, and extracts structured business intelligence using the Google Gemini API.
+
+The application uses **Apify as the primary website crawler** and **Playwright as a fallback**, processes content using **BeautifulSoup**, validates AI-generated information using **Pydantic**, and presents the results through a **React + TypeScript dashboard**.
+
+### ✨ Key Features
+
+- 🌐 Automated website crawling and relevant subpage discovery.
+- 🤖 AI-powered company intelligence extraction using Gemini.
+- 🔄 Hybrid crawling with Apify and Playwright fallback.
+- 🧹 HTML cleaning and content preprocessing.
+- 📊 Structured company reports with confidence scores.
+- 📧 Public email and LinkedIn URL extraction.
+- 🛡️ Error handling, retry logic, and partial report support.
+- 💾 JSON report persistence and CSV export.
+- 🖥️ Interactive React dashboard with saved reports.
+- 🧪 Backend unit and integration tests.
+
+---
+
+# 🏗️ Architecture
+
+## 1. High-Level Data Flow
+
+The application follows a modular pipeline architecture. Each component performs a specific task, from accepting the company domain to generating the final structured intelligence report.
+
+```mermaid
+flowchart TD
+    A(["👤 User enters company domain"]) --> B["⚛️ React Dashboard"]
+    B --> C["⚡ FastAPI Backend"]
+    C --> D["⚙️ Analysis Pipeline"]
+
+    D --> E["🌐 Apify Website Crawler"]
+    E --> F{"Crawling successful?"}
+
+    F -->|Yes| G["Extract Markdown and Metadata"]
+    F -->|No / Timeout / Insufficient Content| H["🎭 Playwright Fallback"]
+
+    H --> I["BeautifulSoup HTML Processing"]
+    I --> J["Clean Website Content"]
+    G --> J
+
+    J --> K["🧠 Gemini API"]
+    K --> L["Structured Company Intelligence"]
+    L --> M["✅ Pydantic Validation"]
+
+    M --> N["📄 Generate Intelligence Report"]
+    N --> O[("💾 JSON Report Storage")]
+    N --> P["📊 CSV Export"]
+    O --> B
+
+    style A fill:#2563eb,color:#fff
+    style C fill:#009688,color:#fff
+    style K fill:#4285f4,color:#fff
+    style M fill:#16a34a,color:#fff
+    style O fill:#64748b,color:#fff
 ```
+
+## 2. Step-by-Step Execution Flow
+
+| Step | Component | Responsibility |
+|---|---|---|
+| 01 | React Frontend | Accepts company domain and page limit. |
+| 02 | FastAPI | Receives and validates the analysis request. |
+| 03 | Analysis Pipeline | Coordinates the complete processing workflow. |
+| 04 | Apify | Crawls relevant website pages and retrieves Markdown content. |
+| 05 | Playwright | Provides browser-based crawling fallback when Apify fails or returns insufficient content. |
+| 06 | BeautifulSoup | Cleans HTML and extracts useful content and deterministic signals. |
+| 07 | Gemini API | Extracts structured company intelligence from processed content. |
+| 08 | Pydantic | Validates the extracted data against defined schemas. |
+| 09 | Storage | Saves generated reports as JSON. |
+| 10 | Dashboard | Displays reports and provides JSON/CSV export options. |
+
+## 3. Project Structure
+
+```text
 ai-lead-enrichment-agent/
+│
 ├── backend/
 │   ├── app/
-│   │   ├── config.py          # Environment-based Pydantic settings
-│   │   ├── logging_config.py  # Structured logging
-│   │   ├── schemas.py         # Pydantic models for requests, responses & LLM output
-│   │   ├── apify_crawler.py   # Apify Website Content Crawler client (primary in hybrid mode)
-│   │   ├── browser.py         # Playwright async Chromium client (fallback / Playwright-only mode)
-│   │   ├── cleaner.py         # BeautifulSoup HTML cleaner & email/LinkedIn/link extractor
-│   │   ├── scraper.py         # Domain normalization & relevant subpage discovery
-│   │   ├── llm.py             # Gemini structured-output extractor with tenacity retries
-│   │   ├── storage.py         # JSON report persistence & listing
-│   │   ├── pipeline.py        # Orchestrates domain -> scrape -> clean -> LLM -> save
-│   │   └── main.py            # FastAPI app, CORS, concurrency guard & API routes
-│   └── tests/                 # Unit & integration tests (pytest)
-├── frontend/                  # React + TypeScript + Vite dashboard (proxies /api -> :8000)
-├── samples/                   # Sample JSON intelligence reports (postman.com, supabase.com, vapi.ai)
-├── data/reports/              # Runtime JSON report storage
+│   │   ├── config.py
+│   │   ├── logging_config.py
+│   │   ├── schemas.py
+│   │   ├── apify_crawler.py
+│   │   ├── browser.py
+│   │   ├── cleaner.py
+│   │   ├── scraper.py
+│   │   ├── llm.py
+│   │   ├── storage.py
+│   │   ├── pipeline.py
+│   │   └── main.py
+│   │
+│   └── tests/
+│
+├── frontend/
+│   └── React + TypeScript + Vite
+│
+├── samples/
+│   ├── output.json
+│   ├── output.csv
+│   ├── postman.com.json
+│   ├── supabase.com.json
+│   └── vapi.ai.json
+│
+├── data/
+│   └── reports/
+│
 ├── requirements.txt
 ├── .env.example
 └── README.md
 ```
 
-### Security & Engineering Guarantees
-- **No frontend secrets:** `GEMINI_API_KEY` is loaded strictly on the backend via environment variables.
-- **Evidence-only extraction:** Gemini is constrained by `response_schema=LLMCompanyIntelligence` and instructed never to invent missing fields; every extracted item cites `source_urls`.
-- **Resilient error handling:** Handles invalid domains (`422`), page timeouts (fallback to `domcontentloaded`), HTTP 404/5xx errors, bot-protection/CAPTCHA blocks (`blocked=True` without bypassing), and LLM failures (`partial` report fallback with deterministic email/LinkedIn signals).
-- **Concurrency & request limits:** Configurable `MAX_PAGES_PER_DOMAIN`, `PAGE_TIMEOUT_MS`, `MAX_CHARS_PER_PAGE`, `MAX_TOTAL_CHARS`, `REQUEST_DELAY_MS`, and `MAX_CONCURRENT_ANALYSES`.
+### 🔧 Backend Component Responsibilities
+
+| File | Responsibility |
+|---|---|
+| `config.py` | Environment-based application configuration. |
+| `logging_config.py` | Structured application logging. |
+| `schemas.py` | Pydantic request, response, and LLM output models. |
+| `apify_crawler.py` | Apify Website Content Crawler integration. |
+| `browser.py` | Playwright async Chromium browser client. |
+| `cleaner.py` | HTML cleaning and email/LinkedIn/link extraction. |
+| `scraper.py` | Domain normalization and relevant subpage discovery. |
+| `llm.py` | Gemini structured-output extraction and retry logic. |
+| `storage.py` | JSON report persistence and listing. |
+| `pipeline.py` | Orchestrates crawling, processing, extraction, and saving. |
+| `main.py` | FastAPI application, CORS, concurrency control, and API routes. |
 
 ---
 
-## Hybrid Crawling (Apify + Playwright Fallback)
+## 🔄 Hybrid Crawling: Apify + Playwright
 
-The backend supports two crawler modes controlled by `CRAWLER_MODE` in `.env`:
+The backend supports two crawling modes controlled by `CRAWLER_MODE` in the `.env` file.
 
-1. **`hybrid` (default when `APIFY_API_TOKEN` is set):**
-   - Uses **Apify Website Content Crawler** (`apify~website-content-crawler`) as the primary crawler to fetch clean Markdown, page URLs, and metadata while respecting `max_pages` (`3`, `6`, or `10`).
-   - Apify's optional AI summarization is **disabled** (`saveMarkdown=True`, `saveHtml=False`); all AI extraction is performed by your configured Gemini model.
-   - If Apify fails, times out, or returns insufficient content (`< 200` chars), the pipeline logs a warning and **automatically falls back to Playwright + BeautifulSoup**.
-2. **`playwright` (Playwright-only mode):**
-   - Set `CRAWLER_MODE=playwright` in `.env` (or leave `APIFY_API_TOKEN` empty) to use local Playwright Chromium exclusively without calling Apify.
+### Hybrid Crawling Workflow
+
+```mermaid
+flowchart TD
+    A["Website Analysis Request"] --> B["Apify Crawler"]
+    B --> C{"Sufficient Content?"}
+    C -->|Yes| D["Use Retrieved Markdown"]
+    C -->|No / Timeout / Error| E["Playwright Browser Fallback"]
+    E --> F["BeautifulSoup HTML Cleaning"]
+    F --> G["Prepared Website Content"]
+    D --> G
+    G --> H["Continue to Gemini Extraction"]
+
+    style B fill:#f59e0b,color:#111
+    style E fill:#16a34a,color:#fff
+    style H fill:#4285f4,color:#fff
+```
+
+### 1. Hybrid Mode (Default)
+
+When `APIFY_API_TOKEN` is configured:
+
+- Uses **Apify Website Content Crawler** (`apify~website-content-crawler`) as the primary crawler.
+- Retrieves clean Markdown, page URLs, and metadata.
+- Respects the selected page limits: 3, 6, or 10.
+- Disables Apify's optional AI summarization (`saveMarkdown=True`, `saveHtml=False`).
+- Falls back to Playwright and BeautifulSoup if Apify fails, times out, or returns insufficient content (`< 200` characters).
+
+All AI extraction is handled by the configured Gemini model.
+
+### 2. Playwright-Only Mode
+
+Set the following in `.env`:
+
+```dotenv
+CRAWLER_MODE=playwright
+```
+
+This mode uses local Playwright Chromium without calling Apify.
 
 ### Apify Setup & Cost Notes
-1. Create an account at [apify.com](https://apify.com) and copy your **API Token** from **Settings → Integrations**.
-2. Add to your `.env` (never commit `.env` or expose `APIFY_API_TOKEN` in the frontend):
-   ```dotenv
-   APIFY_API_TOKEN=your_apify_api_token_here
-   CRAWLER_MODE=hybrid
-   APIFY_TIMEOUT_SECS=120
-   ```
-3. **Cost:** Apify provides a monthly free tier (\$5/month in platform credits). `apify~website-content-crawler` bills based on compute units / pages crawled; keeping `max_pages` at `3`–`6` and disabling Apify's optional AI summarization keeps per-domain usage minimal.
+
+1. Create an account at [Apify](https://apify.com).
+2. Navigate to Settings → Integrations.
+3. Copy your API token.
+4. Add the token to `.env`.
+
+```dotenv
+APIFY_API_TOKEN=your_apify_api_token_here
+CRAWLER_MODE=hybrid
+APIFY_TIMEOUT_SECS=120
+```
+
+**Cost considerations:**
+
+Apify usage depends on crawler compute consumption and pages crawled. Check the current Apify pricing and free-credit terms before running large crawls. Keeping page limits at 3–6 helps control usage.
 
 ---
 
-## Setup & Running Locally
+## 🧠 AI Extraction Pipeline
 
-### 1. Backend Setup
+The application uses the Google Gemini API to extract structured, evidence-backed company information from processed website content.
+
+### Extracted Intelligence
+
+| Field | Description |
+|---|---|
+| Company Overview | Concise two-sentence company description. |
+| Products & Services | Main products and services offered. |
+| Target Audience / ICP | Intended customers and user segments. |
+| Business Model | Identifiable business model. |
+| Pricing Information | Publicly available pricing details. |
+| Contact Points | Public company email addresses. |
+| LinkedIn URLs | Discoverable LinkedIn profile and company URLs. |
+| Leadership | Founders, executives, and team members when available. |
+| Confidence Score | Estimated quality and completeness of extracted information. |
+| Source URLs | Evidence pages supporting extracted information. |
+
+### Structured Output Validation
+
+The Gemini extractor uses a Pydantic response schema (`LLMCompanyIntelligence`) to maintain a consistent output structure.
+
+The extraction prompt instructs the model not to invent missing information. Extracted information is associated with source URLs wherever available.
+
+---
+
+## 🛡️ Security & Engineering Guarantees
+
+### Security
+
+- **No frontend secrets:** `GEMINI_API_KEY` is loaded on the backend through environment variables.
+- **API token protection:** Apify credentials are never exposed in frontend code.
+- **Evidence-based extraction:** The LLM is instructed to avoid inventing unavailable information.
+- **Source tracking:** Extracted information can include supporting source URLs.
+
+### Error Handling & Resilience
+
+- Invalid domains return HTTP `422`.
+- Page timeouts use a fallback navigation strategy (`domcontentloaded`).
+- HTTP 404 and 5xx errors are handled.
+- Bot-protection and CAPTCHA blocks are recorded without bypass attempts.
+- Gemini API failures can produce partial reports with deterministic email and LinkedIn signals.
+- Temporary API failures use retry logic where applicable.
+- One failed website analysis should not crash the entire application workflow.
+
+### Configurable Limits
+
+The following settings help control resource usage and crawling behavior:
+
+- `MAX_PAGES_PER_DOMAIN`
+- `PAGE_TIMEOUT_MS`
+- `MAX_CHARS_PER_PAGE`
+- `MAX_TOTAL_CHARS`
+- `REQUEST_DELAY_MS`
+- `MAX_CONCURRENT_ANALYSES`
+
+---
+
+## ⚙️ Setup & Running Locally
+
+### Prerequisites
+
+- Python 3.12+
+- Node.js and npm
+- Google Gemini API key
+- Apify API token (optional for Playwright-only mode)
+
+### 1. Clone Repository
+
+```bash
+git clone https://github.com/AnkitBhavarkar/ai-website-intelligence-agent.git
+
+cd ai-website-intelligence-agent
+```
+
+### 2. Backend Setup
 
 ```powershell
-# Create and activate virtual environment
+# Create virtual environment
 python -m venv .venv
+
+# Activate virtual environment
 .\.venv\Scripts\Activate.ps1
 
 # Install Python dependencies
 pip install -r requirements.txt
 
-# Install Playwright Chromium browser
+# Install Playwright Chromium
 playwright install chromium
 
-# Configure environment variables
+# Create environment file
 Copy-Item .env.example .env
-# Edit .env and set GEMINI_API_KEY=your_actual_key
 ```
 
-Run the FastAPI server:
+Configure your `.env` file:
+
+```dotenv
+GEMINI_API_KEY=your_gemini_api_key
+GEMINI_MODEL=gemini-3.5-flash-lite
+
+APIFY_API_TOKEN=your_apify_api_token
+CRAWLER_MODE=hybrid
+APIFY_TIMEOUT_SECS=120
+```
+
+Use only the environment variables supported by your actual `.env.example`.
+
+### 3. Start Backend
 
 ```powershell
 uvicorn backend.app.main:app --reload --host 0.0.0.0 --port 8000
 ```
 
-Run backend tests:
+Backend API documentation:
+
+```text
+http://localhost:8000/docs
+```
+
+### 4. Frontend Setup
+
+Open a separate terminal:
+
+```powershell
+cd frontend
+
+npm install
+
+npm run dev
+```
+
+Open the application:
+
+```text
+http://localhost:5173
+```
+
+The Vite development server proxies `/api/*` requests to the FastAPI backend on port `8000`.
+
+### 5. Run Backend Tests
 
 ```powershell
 pytest backend/tests -v
 ```
 
-### 2. Frontend Setup
+---
 
-```powershell
-cd frontend
-npm install
-npm run dev
+## 🔌 API Endpoints
+
+| Method | Endpoint | Description |
+|---|---|---|
+| `GET` | `/api/health` | Backend health, model name, Gemini connectivity, and Apify status. |
+| `POST` | `/api/analyze` | Runs the complete website analysis pipeline. |
+| `GET` | `/api/reports` | Lists saved JSON reports, newest first. |
+| `GET` | `/api/reports/{report_id}` | Retrieves a saved report. |
+| `GET` | `/api/reports/{report_id}/csv` | Exports a saved report as CSV. |
+| `POST` | `/api/reports/{report_id}/retry-extraction` | Retries Gemini extraction using preserved scraped content without re-crawling. |
+
+### Example Analysis Request
+
+```json
+{
+  "domain": "supabase.com",
+  "max_pages": 6
+}
 ```
 
-Open `http://localhost:5173` in your browser. Vite proxies `/api/*` requests to `http://localhost:8000`.
+---
+
+## 📂 Sample Outputs
+
+The repository includes sample intelligence reports for all three required test domains.
+
+| Domain | JSON Report | CSV Report |
+|---|---|---|
+| Postman | `samples/postman.com.json` | `samples/postman.com.csv` |
+| Supabase | `samples/supabase.com.json` | `samples/supabase.com.csv` |
+| Vapi | `samples/vapi.ai.json` | `samples/vapi.ai.csv` |
+
+Combined outputs:
+
+- `samples/output.json`
+- `samples/output.csv`
+
+These files demonstrate the structured report format generated by the application. Each report may contain complete or partial extraction results depending on website accessibility and LLM availability.
 
 ---
 
-## API Endpoints
+## 🧪 Testing
 
-| Method | Path | Description |
-| --- | --- | --- |
-| `GET` | `/api/health` | Returns backend health, model name, Gemini connectivity, and Apify status |
-| `POST` | `/api/analyze` | Body: `{"domain": "supabase.com", "max_pages": 6}` — runs the full pipeline and returns `CompanyIntelligenceReport` |
-| `GET` | `/api/reports` | Lists saved JSON reports sorted newest-first |
-| `GET` | `/api/reports/{report_id}` | Fetches a full saved report by ID |
-| `GET` | `/api/reports/{report_id}/csv` | Downloads a saved report as CSV |
-| `POST` | `/api/reports/{report_id}/retry-extraction` | Retries Gemini extraction using preserved scraped content without re-crawling |
+The backend includes unit and integration tests covering key application components.
+
+Run the test suite:
+
+```bash
+pytest backend/tests -v
+```
+
+Tests cover areas such as:
+
+- Domain validation.
+- Content processing.
+- Crawling behavior.
+- Gemini extraction and retry handling.
+- Partial report generation.
+- API request and response behavior.
 
 ---
 
-## Sample Outputs
+## 🎯 Assignment Test Domains
 
-Pre-generated genuine sample intelligence reports for `postman.com`, `supabase.com`, and `vapi.ai` are included in `samples/`:
-- `samples/output.json` & `samples/output.csv` (combined reports for all 3 domains)
-- `samples/postman.com.json` & `samples/postman.com.csv`
-- `samples/supabase.com.json` & `samples/supabase.com.csv`
-- `samples/vapi.ai.json` & `samples/vapi.ai.csv`
+The application was designed and tested against the three domains specified in the SoftwareBrio assignment:
+
+```text
+postman.com
+supabase.com
+vapi.ai
+```
+
+---
+
+## 👨‍💻 Author
+
+**Ankit Bhavarkar**
+
+AI Agent Developer | Automation Engineer
+
+GitHub: [AnkitBhavarkar](https://github.com/AnkitBhavarkar)
+
+---
+
+<p align="center">
+  <strong>Built with Python, FastAPI, React, Apify, Playwright, BeautifulSoup, and Google Gemini.</strong>
+</p>
